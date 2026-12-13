@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome – Login & Register</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="flex items-center justify-center p-4 relative">
+  <div class="blob w-72 h-72 bg-purple-500 -top-10 -left-10"></div>
+  <div class="blob w-80 h-80 bg-pink-500 bottom-0 right-0" style="animation-delay:-4s"></div>
+  <div class="blob w-60 h-60 bg-blue-500 top-1/2 left-1/2" style="animation-delay:-8s"></div>
+
+  <main class="card relative w-full max-w-md rounded-3xl p-6 sm:p-9 shadow-2xl">
+    <div class="text-center mb-6">
+      <div class="mx-auto w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-500 to-pink-500 flex items-center justify-center text-2xl pop">✦</div>
+      <h1 id="title" class="text-2xl sm:text-3xl font-bold mt-4">Welcome back</h1>
+      <p id="sub" class="text-sm mt-1" style="color:var(--muted)">Sign in to continue to your account</p>
+    </div>
+
+    <div id="tabs" class="tabs relative grid grid-cols-2 p-1 rounded-xl bg-white/10 mb-6 text-sm font-medium">
+      <div id="pill" class="absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-lg bg-white/20 transition-all duration-300"></div>
+      <button id="tLogin" class="relative py-2 rounded-lg">Login</button>
+      <button id="tReg" class="relative py-2 rounded-lg" style="color:var(--muted)">Register</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form id="login" class="view space-y-4" novalidate>
+      <div class="field"><input id="le" type="email" placeholder=" " autocomplete="email"><label for="le">Email address</label><div class="msg"></div></div>
+      <div class="field"><input id="lp" type="password" placeholder=" " autocomplete="current-password"><label for="lp">Password</label>
+        <button type="button" class="eye" data-t="lp" aria-label="Show password">👁</button><div class="msg"></div></div>
+      <div class="flex items-center justify-between text-sm">
+        <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="accent-violet-500 w-4 h-4"> Remember me</label>
+        <a href="#" class="text-violet-300 hover:text-white transition">Forgot password?</a>
+      </div>
+      <button class="btn w-full py-3 rounded-xl font-semibold flex items-center justify-center gap-2" type="submit"><span>Sign in</span></button>
+      <p class="text-center text-sm" style="color:var(--muted)">No account? <a href="#register" class="text-violet-300 hover:text-white font-medium">Register</a></p>
+    </form>
+
+    <!-- REGISTER -->
+    <form id="register" class="view space-y-4 hidden" novalidate>
+      <div class="field"><input id="rn" type="text" placeholder=" " autocomplete="name"><label for="rn">Full name</label><div class="msg"></div></div>
+      <div class="field"><input id="re" type="email" placeholder=" " autocomplete="email"><label for="re">Email address</label><div class="msg"></div></div>
+      <div class="field"><input id="rp" type="password" placeholder=" " autocomplete="new-password"><label for="rp">Password</label>
+        <button type="button" class="eye" data-t="rp" aria-label="Show password">👁</button><div class="msg"></div></div>
+      <div>
+        <div class="flex gap-1.5"><i class="s h-1.5 flex-1 rounded bg-white/15 transition-all"></i><i class="s h-1.5 flex-1 rounded bg-white/15 transition-all"></i><i class="s h-1.5 flex-1 rounded bg-white/15 transition-all"></i><i class="s h-1.5 flex-1 rounded bg-white/15 transition-all"></i></div>
+        <p id="sl" class="text-xs mt-1" style="color:var(--muted)">Use 8+ characters with numbers &amp; symbols</p>
+      </div>
+      <div class="field"><input id="rc" type="password" placeholder=" " autocomplete="new-password"><label for="rc">Confirm password</label><div class="msg"></div></div>
+      <label class="flex items-start gap-2 text-sm cursor-pointer"><input id="rt" type="checkbox" class="accent-violet-500 w-4 h-4 mt-0.5"> <span>I agree to the Terms &amp; Privacy Policy</span></label>
+      <div class="msg" id="rtm"></div>
+      <button class="btn w-full py-3 rounded-xl font-semibold flex items-center justify-center gap-2" type="submit"><span>Create account</span></button>
+      <p class="text-center text-sm" style="color:var(--muted)">Already registered? <a href="#login" class="text-violet-300 hover:text-white font-medium">Login</a></p>
+    </form>
+
+    <!-- SUCCESS -->
+    <div id="ok" class="view hidden text-center py-6">
+      <svg class="mx-auto pop" width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="42" fill="none" stroke="#a78bfa" stroke-width="4"/><path class="check" d="M27 46l13 13 24-28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2 id="okt" class="text-xl font-bold mt-5">Success!</h2>
+      <p id="oks" class="text-sm mt-1" style="color:var(--muted)"></p>
+      <button id="back" class="btn mt-6 px-8 py-2.5 rounded-xl font-semibold">Back</button>
+    </div>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

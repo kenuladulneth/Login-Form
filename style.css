@@ -1,0 +1,34 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
+  --bg1:#0f0c29;--bg2:#302b63;--bg3:#24243e;--card:rgba(255,255,255,.08);--text:#fff;--muted:#c4c1e0;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--text);
+  background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));background-size:300% 300%;animation:bg 14s ease infinite;min-height:100vh;overflow-x:hidden}
+@keyframes bg{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes blob{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-50px) scale(1.15)}66%{transform:translate(-30px,30px) scale(.9)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes slideIn{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.blob{position:absolute;border-radius:9999px;filter:blur(60px);opacity:.5;animation:blob 12s ease-in-out infinite}
+.card{background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.15);animation:fadeUp .8s ease both}
+.view{animation:slideIn .45s ease both}
+.shake{animation:shake .45s}
+.field{position:relative}
+.field input{width:100%;padding:1.4rem 2.8rem .5rem 1rem;border-radius:.85rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:var(--text);outline:none;transition:.25s;font-size:1rem}
+.field input:focus{border-color:#a78bfa;box-shadow:0 0 0 4px rgba(167,139,250,.25);background:rgba(255,255,255,.12)}
+.field label{position:absolute;left:1rem;top:1rem;color:var(--muted);pointer-events:none;transition:.2s;transform-origin:left}
+.field input:focus+label,.field input:not(:placeholder-shown)+label{transform:translateY(-.6rem) scale(.78);color:#c4b5fd}
+.field.err input{border-color:#f87171}
+.msg{font-size:.78rem;color:#fca5a5;margin-top:.25rem;min-height:1rem}
+.btn{background:linear-gradient(90deg,#7c3aed,#ec4899);transition:.25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(236,72,153,.4)}
+.btn:active{transform:scale(.98)}
+.spinner{width:20px;height:20px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+.check{stroke-dasharray:50;stroke-dashoffset:50;animation:draw .6s .3s ease forwards}
+.pop{animation:pop .5s ease both}
+.eye{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);cursor:pointer;background:none;border:0;padding:.25rem}
+.eye:hover{color:#fff}
+.tabs button{transition:.3s}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important}}
