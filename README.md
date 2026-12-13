@@ -46,7 +46,7 @@ A modern and responsive Login Form UI built using HTML, Tailwind CSS, and JavaSc
 <h2>📸 Screenshots</h2>
 
 <p align="center">
-  <img src="screenshots/login-form.png" alt="Modern Login Form Screenshot" width="800">
+  <img src="screenshots/login-form.png.png" alt="Modern Login Form Screenshot" width="800">
 </p>
 
 <h2>📂 Project Structure</h2>
@@ -67,17 +67,9 @@ Modern-Login-Form/
 
 <h3>1. Clone the Repository</h3>
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+https://kenuladulneth.github.io/Login-Form/
 
-<h3>2. Open the Project Folder</h3>
-
-```bash
-cd Modern-Login-Form
-```
-
-<h3>3. Run the Project</h3>
+<h3>2. Run the Project</h3>
 
 <p>Open <code>index.html</code> in your preferred web browser.</p>
 
@@ -90,15 +82,10 @@ This project was developed to improve my front-end web development skills and ga
 <h2>👨‍💻 Developer</h2>
 
 <p align="center">
-  <img src="https://github.com/YOUR_GITHUB_USERNAME.png" width="120" height="120" alt="Developer Avatar">
-  <br><br>
   <strong>Kenula Dulneth</strong>
   <br>
   Undergraduate Full-Stack Software Engineer
   <br><br>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    GitHub Profile
-  </a>
 </p>
 
 <h2>📄 License</h2>
