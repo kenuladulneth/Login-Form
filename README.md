@@ -65,7 +65,7 @@ Modern-Login-Form/
 
 <h2>⚙️ How to Run</h2>
 
-<h3>1. Clone the Repository</h3>
+<h3>1. Project demo link</h3>
 
 https://kenuladulneth.github.io/Login-Form/
 
